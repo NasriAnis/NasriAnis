@@ -1,6 +1,6 @@
 # Hi, I'm Anis
 
-I'm a self-taught systems software developer / web developer. I'm passionate about security researcher, low-level programming, simplicity and no abstraction.
+I'm a self-taught junior systems software developer / web developer. I'm passionate about security researcher, low-level programming, simplicity and no abstraction.
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" />&nbsp;
