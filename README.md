@@ -13,5 +13,5 @@ I'm a self-taught junior systems software developer / web developer. I'm passion
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NasriAnis&layout=compact&theme=dark&hide=emacs%20lisp,lua" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NasriAnis&layout=compact&theme=dark&hide=emacs%20lisp,lua,HTML,CSS" />
 </p>
