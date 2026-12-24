@@ -11,7 +11,3 @@ I'm a self-taught junior systems software developer / web developer. I'm passion
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />&nbsp;
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 </p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NasriAnis&layout=compact&theme=dark&hide=emacs%20lisp,lua,HTML,CSS" />
-</p>
