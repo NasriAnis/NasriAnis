@@ -11,3 +11,33 @@ I'm a self-taught junior systems software developer / web developer. I'm passion
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />&nbsp;
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 </p>
+
+## LowLevel
+
+<p>
+  <a href="https://github.com/NasriAnis/Spider"><img src="cards/Spider.svg" width="420" alt="Spider"></a>
+  <a href="https://github.com/NasriAnis/Drone"><img src="cards/Drone.svg" width="420" alt="Drone"></a>
+</p>
+
+## Tools
+
+<p>
+  <a href="https://github.com/NasriAnis/Lokr"><img src="cards/Lokr.svg" width="420" alt="Lokr"></a>
+  <a href="https://github.com/NasriAnis/rubsidian"><img src="cards/rubsidian.svg" width="420" alt="rubsidian"></a>
+  <a href="https://github.com/NasriAnis/searchit"><img src="cards/searchit.svg" width="420" alt="searchit"></a>
+</p>
+
+## Neovim Plugins
+
+<p>
+  <a href="https://github.com/NasriAnis/termdeck.nvim"><img src="cards/termdeck.nvim.svg" width="420" alt="termdeck.nvim"></a>
+  <a href="https://github.com/NasriAnis/recompile.nvim"><img src="cards/recompile.nvim.svg" width="420" alt="recompile.nvim"></a>
+  <a href="https://github.com/NasriAnis/themepick.nvim"><img src="cards/themepick.nvim.svg" width="420" alt="themepick.nvim"></a>
+</p>
+
+## Web
+
+<p>
+  <a href="https://github.com/NasriAnis/Djezzy-Partner-Portal"><img src="cards/Djezzy-Partner-Portal.svg" width="420" alt="Djezzy-Partner-Portal"></a>
+  <a href="https://github.com/NasriAnis/ruchat"><img src="cards/ruchat.svg" width="420" alt="ruchat"></a>
+</p>
