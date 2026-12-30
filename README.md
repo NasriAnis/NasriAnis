@@ -12,32 +12,34 @@ I'm a self-taught junior systems software developer / web developer. I'm passion
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 </p>
 
-## LowLevel
+## Projects
 
-<p>
-  <a href="https://github.com/NasriAnis/Spider"><img src="cards/Spider.svg" width="420" alt="Spider"></a>
-  <a href="https://github.com/NasriAnis/Drone"><img src="cards/Drone.svg" width="420" alt="Drone"></a>
-</p>
+### Low Level
 
-## Tools
+| Project | Description | Stack |
+|---|---|---|
+| [Spider](https://github.com/NasriAnis/Spider) | My own operating system written by hand ! | C and assembly |
+| [Drone](https://github.com/NasriAnis/Drone) | schematics and code of my hand made drone | C |
 
-<p>
-  <a href="https://github.com/NasriAnis/Lokr"><img src="cards/Lokr.svg" width="420" alt="Lokr"></a>
-  <a href="https://github.com/NasriAnis/rubsidian"><img src="cards/rubsidian.svg" width="420" alt="rubsidian"></a>
-  <a href="https://github.com/NasriAnis/searchit"><img src="cards/searchit.svg" width="420" alt="searchit"></a>
-</p>
+### Tools
 
-## Neovim Plugins
+| Project | Description | Stack |
+|---|---|---|
+| [Lokr](https://github.com/NasriAnis/Lokr) | Secure Password Manager, save, view, search and securely store passwords locally. | C |
+| [rubsidian](https://github.com/NasriAnis/rubsidian) | Fast, native Markdown vault editor in Rust. Opens your Obsidian vault, uses about 60 MB of memory. | Rust and GPUI |
+| [searchit](https://github.com/NasriAnis/searchit) | Search engine for local pdf, html, txt etc... files content | Rust |
 
-<p>
-  <a href="https://github.com/NasriAnis/termdeck.nvim"><img src="cards/termdeck.nvim.svg" width="420" alt="termdeck.nvim"></a>
-  <a href="https://github.com/NasriAnis/recompile.nvim"><img src="cards/recompile.nvim.svg" width="420" alt="recompile.nvim"></a>
-  <a href="https://github.com/NasriAnis/themepick.nvim"><img src="cards/themepick.nvim.svg" width="420" alt="themepick.nvim"></a>
-</p>
+### Neovim Plugins
 
-## Web
+| Project | Description | Stack |
+|---|---|---|
+| [termdeck.nvim](https://github.com/NasriAnis/termdeck.nvim) | Terminal Sessions Neovim plugin, view running commands and agents directly from the bufferline | Lua |
+| [recompile.nvim](https://github.com/NasriAnis/recompile.nvim) | Emacs style Compilation Neovim plugin | Lua |
+| [themepick.nvim](https://github.com/NasriAnis/themepick.nvim) | Neovim Colorscheme picker plugin | Lua |
 
-<p>
-  <a href="https://github.com/NasriAnis/Djezzy-Partner-Portal"><img src="cards/Djezzy-Partner-Portal.svg" width="420" alt="Djezzy-Partner-Portal"></a>
-  <a href="https://github.com/NasriAnis/ruchat"><img src="cards/ruchat.svg" width="420" alt="ruchat"></a>
-</p>
+### Web
+
+| Project | Description | Stack |
+|---|---|---|
+| [Djezzy-Partner-Portal](https://github.com/NasriAnis/Djezzy-Partner-Portal) | A Django-based platform for Djezzy Telecom Operator (Build during my internship) to manage offers sold through outside sellers. | Django and python |
+| [ruchat](https://github.com/NasriAnis/ruchat) | Messaging Web Server. | Rust |
